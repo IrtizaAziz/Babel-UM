@@ -1,0 +1,138 @@
+================================================================================
+babel@um - USER MANUAL
+================================================================================
+
+Welcome to babel@um, the University's centralized digital archive and knowledge base. 
+This platform allows you to explore research papers, visualize system architectures using AI, and manage your own academic contributions.
+
+TABLE OF CONTENTS
+-----------------
+1. Getting Started & Authentication
+2. The Dashboard & Discovery
+3. Interacting with Projects (Search, Save, Ask AI)
+4. Deep Dive: Project Details & AI Tools
+5. Contributing Your Work
+6. Your Profile & Activity
+7. BabelBot (Global Assistant)
+8. Troubleshooting
+
+================================================================================
+
+1. GETTING STARTED & AUTHENTICATION
+-----------------------------------
+Access the platform via your web browser.
+
+Logging In:
+- **Role Selection**: Choose between 'Student', 'Lecturer', or 'Admin' at the top of the login form.
+- **SiswaMail SSO**: Click the dark blue "Login with SiswaMail" button to simulate a secure university Single Sign-On process.
+- **Email/Password**:
+  - *Students*: You MUST use your matriculation email format (e.g., `23405872@siswa.um.edu.my`). The system validates that the email starts with 8 digits.
+  - *Lecturers/Admins*: Use standard university email formats (e.g., `lecturer@um.edu.my`).
+- **Social Login**: Google and GitHub options are available for quick access (simulated).
+
+Registering:
+- Click "Register now" at the bottom of the login card.
+- Enter your Full Name, valid University Email, and Password.
+
+================================================================================
+
+2. THE DASHBOARD & DISCOVERY
+----------------------------
+Once logged in, you will land on the Dashboard.
+
+- **Hero Search Bar**: The large search bar allows you to find projects by Title, Author, or Keywords.
+- **Quick Filters**: Below the search bar, click on department tags (e.g., "Computer Science", "Biology") to instantly filter the feed.
+- **Project Feed**: The main area displays the latest "Published" projects from other researchers.
+  - *Note*: Your own projects are hidden from this feed; view them in your Profile.
+- **Navigation Drawer**: Click the Menu icon (top left on mobile) or use the sidebar (desktop) to navigate between "Dashboard", "My Profile", "Saved Papers", and external University links (Library, Exam Papers).
+
+================================================================================
+
+3. INTERACTING WITH PROJECTS
+----------------------------
+Each project appears as a card in the grid.
+
+- **Save to Library**: Click the Bookmark icon on any card. These projects are accessible in the "Saved Papers" view via the navigation menu.
+- **Quick Stats**: View the view count and download count on the card face.
+- **Ask AI (Inline)**:
+  1. Click the "Robot/Smart Toy" icon on a project card.
+  2. A mini chat window opens *inside* the card.
+  3. Type a question (e.g., "What is the main finding?").
+  4. The AI analyzes the abstract and provides a quick answer without you needing to open the full document.
+
+================================================================================
+
+4. DEEP DIVE: PROJECT DETAILS & AI TOOLS
+----------------------------------------
+Clicking on a project title opens the detailed view.
+
+Viewing the Paper:
+- **PDF Preview**: A simulated PDF viewer appears on the left (or top on mobile).
+- **Metadata**: View authors, dates, peer-review status, and license info.
+
+AI Research Tools (Right Sidebar):
+- **Citation Generator**: 
+  - Click "Citation".
+  - The AI generates formatted citations in APA, MLA, Chicago, Harvard, and BibTeX.
+  - Click the Copy icon next to any format to copy it to your clipboard.
+  
+- **System Visualization (Mermaid.js)**:
+  - Click "Visualize".
+  - The AI analyzes the project's abstract to understand the system logic.
+  - It automatically renders two diagrams:
+    1. **Context Diagram**: High-level view of entities and data flow.
+    2. **Data Flow Diagram (DFD Level 0)**: Detailed process breakdown.
+  - Use this to quickly grasp complex technical architectures.
+
+================================================================================
+
+5. CONTRIBUTING YOUR WORK
+-------------------------
+You can upload your own research from the Dashboard Sidebar (Desktop) or Profile.
+
+1. **Locate the Widget**: Look for "Contribute Work" on the right sidebar of the Dashboard.
+2. **File Upload**: Drag and drop a PDF file.
+3. **AI Abstract Generation**:
+   - If you have a file or a title, click "Analyze PDF" or "Generate from Title".
+   - Gemini AI will write a professional abstract for you automatically.
+   - You can edit the generated text before submitting.
+4. **Metadata**: Select the Department and Year.
+5. **Submit**: Click "Submit to Archive".
+   - The project enters a "Pending" state.
+   - **Simulation**: After 30 seconds, the system auto-approves your project, changing status to "Published". You will receive a notification toast when this happens.
+
+================================================================================
+
+6. YOUR PROFILE & ACTIVITY
+--------------------------
+Navigate to "My Profile" via the Header Avatar or Navigation Menu.
+
+- **Personal Stats**: View your total project count, total views, and citations.
+- **Project Management**:
+  - Switch tabs between "Published", "Pending", and "Drafts".
+  - Click on any of your projects to view them details.
+- **Activity Feed**: A timeline on the right shows your recent actions (submissions, comments). 
+  - Some actions allow an "Undo" operation (simulated).
+
+================================================================================
+
+7. BABELBOT (GLOBAL ASSISTANT)
+------------------------------
+BabelBot is your AI Librarian, available on every page.
+
+- **Access**: Click the floating round button (bottom right corner).
+- **Capabilities**:
+  - Ask general questions: "What is the latest research in AI?"
+  - Ask specific questions: "Do we have any papers on 'Quantum Computing'?"
+- **Context Awareness**: BabelBot has access to the *entire* database metadata. It can recommend papers, summarize trends, and point you to specific authors.
+
+================================================================================
+
+8. TROUBLESHOOTING
+------------------
+- **"Student email must start with 8 digits..."**: Ensure you are using the format `12345678@siswa.um.edu.my` when logging in as a student.
+- **Notifications**: Check the bell icon in the header for a history of system alerts (e.g., approval success).
+
+================================================================================
+Generated for babel@um v1.0
+================================================================================
